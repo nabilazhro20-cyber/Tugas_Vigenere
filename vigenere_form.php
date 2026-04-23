@@ -150,7 +150,7 @@
         <p>
             1. Nabila Zahro (232350001)<br>
             2. Muhammad Habibie (232350009)<br>
-            3. Naufal Al Munawar (2323500)
+            3. Naufal Al Munawar (232350019)
         </p>
       </div>
 
